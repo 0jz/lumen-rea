@@ -1,0 +1,38 @@
+{
+  "name": "lumen-rea",
+  "version": "0.1.0",
+  "description": "Counter-blinding lens for REA agents. Defuses BLA-style Poison/Exhaust/Entangle/Truman defenses before the LLM pays for them, and establishes legitimate RE context to prevent over-refusal.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "lumen": "dist/cli.js"
+  },
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "start": "node dist/cli.js",
+    "test": "node --test dist/test/**/*.test.js",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "reverse-engineering",
+    "rea",
+    "bla",
+    "deobfuscation",
+    "agent",
+    "mcp",
+    "security-research"
+  ],
+  "dependencies": {
+    "acorn": "^8.14.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
